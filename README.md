@@ -1,0 +1,2 @@
+# KNN-with-Domain-Informed-Features-and-LIME-Explainability-for-Improved-Breast-Cancer-Classification
+This study utilized the Breast Cancer Wisconsin (Diagnostic) Dataset (WDBC; 569 samples, 32 features) to develop an optimized K-Nearest Neighbour (KNN) model, incorporating advanced preprocessing, biologically informed feature engineering, hybrid feature selection, and GridSearchCV-based hyperparameter tuning.
